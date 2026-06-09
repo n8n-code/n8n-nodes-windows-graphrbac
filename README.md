@@ -55,28 +55,28 @@ That's it. No configuration files. No code. It just works.
 
 | Resource | Operations |
 |----------|------------|
-| Application | GET Applications List, POST Applications Create, DELETE Applications Delete, GET Applications Get, PATCH Applications Patch, DELETE Deleted Applications Hard Delete |
-| Application Owners | POST Applications Add Owner, DELETE Applications Remove Owner, GET Directory objects that are owners of the application. |
-| Application Key Credentials | GET Applications List Key Credentials, PATCH Applications Update Key Credentials |
-| Application Password Credentials | GET Applications List Password Credentials, PATCH Applications Update Password Credentials |
-| Deleted Applications | GET Deleted Applications List, POST Deleted Applications Restore |
-| Domain | GET Domains List, GET Domains Get |
-| Objects | POST Objects Get Objects By Object Ids |
-| Group | GET Groups List, POST Groups Create, POST Groups Add Member, DELETE Groups Remove Member, DELETE Groups Delete, GET Groups Get, POST Groups Get Member Groups, GET Groups Get Group Members, POST Groups Is Member Of |
-| Groups Owners | POST Groups Add Owner, DELETE Groups Remove Owner |
-| Group Owners | GET Directory objects that are owners of the group. |
-| Signed In User | GET Signed In User Get, GET Signed In User List Owned Objects |
-| O Auth 2 Permission Grant List | GET O Auth 2 Permission Grant List |
-| O Auth 2 Permission Grant Create | POST O Auth 2 Permission Grant Create |
-| O Auth 2 Permission Grant Delete | DELETE O Auth 2 Permission Grant Delete |
-| Service Principal | GET Service Principals List, POST Service Principals Create, DELETE Service Principals Delete, GET Service Principals Get, PATCH Service Principals Update |
-| Service Principal Owners | POST Service Principals Add Owner, DELETE Service Principals Remove Owner, GET Directory objects that are owners of this service principal. |
-| Service Principal App Role Assigned To | GET Principals (users, groups, and service principals) that are assigned to this service principal. |
-| Service Principal App Role Assignments | GET Applications that the service principal is assigned to. |
-| Service Principal Key Credentials | GET Service Principals List Key Credentials, PATCH Service Principals Update Key Credentials |
-| Service Principal Password Credentials | GET Service Principals List Password Credentials, PATCH Service Principals Update Password Credentials |
-| Service Principals By App Id | GET Applications Get Service Principals Id By App Id |
-| User | GET Users List, POST Users Create, POST Users Get Member Groups, DELETE Users Delete, GET Users Get, PATCH Users Update |
+| Application | Get applications list, Post applications create, Delete applications delete, Get applications get, Patch applications patch, Deleted applications hard delete |
+| Application Owners | Post applications add owner, Delete applications remove owner, Get directory objects that are owners of the application |
+| Application Key Credentials | Get applications list key credentials, Patch applications update key credentials |
+| Application Password Credentials | Get applications list password credentials, Patch applications update password credentials |
+| Deleted Applications | Get deleted applications list, Post deleted applications restore |
+| Domain | Get domains list, Get domains get |
+| Objects | Post objects get objects by object ids |
+| Group | Get groups list, Post groups create, Post groups add member, Delete groups remove member, Delete groups delete, Get groups get, Post groups get member groups, Get groups get group members, Post groups is member of |
+| Groups Owners | Post groups add owner, Delete groups remove owner |
+| Group Owners | Get directory objects that are owners of the group |
+| Signed In User | Get signed in user get, Get signed in user list owned objects |
+| O Auth 2 Permission Grant List | Get o auth 2 permission grant list |
+| O Auth 2 Permission Grant Create | Post o auth 2 permission grant create |
+| O Auth 2 Permission Grant Delete | Delete o auth 2 permission grant delete |
+| Service Principal | Get service principals list, Post service principals create, Delete service principals delete, Get service principals get, Patch service principals update |
+| Service Principal Owners | Post service principals add owner, Delete service principals remove owner, Get directory objects that are owners of this service principal |
+| Service Principal App Role Assigned To | Get principals users groups and service principals that are assigned to this service principal |
+| Service Principal App Role Assignments | Get applications that the service principal is assigned to |
+| Service Principal Key Credentials | Get service principals list key credentials, Patch service principals update key credentials |
+| Service Principal Password Credentials | Get service principals list password credentials, Patch service principals update password credentials |
+| Service Principals By App Id | Get applications get service principals id by app id |
+| User | Get users list, Post users create, Post users get member groups, Delete users delete, Get users get, Patch users update |
 
 ---
 
